@@ -67,22 +67,31 @@ export const sample={
   "sources": [
     {
       "id": "proposal",
-      "label": "Sample proposal"
+      "label": "Sample signed proposal"
+    },
+    {
+      "id": "discussion",
+      "label": "Sample team discussion"
     }
   ],
   "evidence": [
     {
       "sourceId": "proposal",
       "location": "page 2",
-      "excerpt": "June 12 is confirmed. June 19 is pending."
+      "excerpt": "Delivery on June 12 is confirmed."
+    },
+    {
+      "sourceId": "discussion",
+      "location": "message 4",
+      "excerpt": "June 19 is proposed; no approval yet."
     }
   ]
 }
 function tests(){
  const assert=v=>{if(!v) throw Error('Check failed')}
  const rejects=fn=>{try{fn()}catch{return true}return false}
- assert(validate(sample).used===sample.evidence[0].excerpt.length)
- assert(render(sample).includes('page 2'))
+ assert(validate(sample).used===sample.evidence.reduce((n,e)=>n+Buffer.byteLength(e.excerpt),0))
+ assert(render(sample).includes('page 2')&&render(sample).includes('message 4'))
  assert(rejects(()=>validate({...sample,maxBytes:1})))
  assert(rejects(()=>validate({...sample,token:'secret'})))
  assert(rejects(()=>validate({...sample,sources:sample.sources.concat(sample.sources)})))
@@ -98,4 +107,4 @@ function tests(){
  assert(inspectSkill('---\nname: sample\ndescription: Example\n---\nRead a citation.').name==='sample')
 }
 export {tests}
-if(typeof process!=='undefined'&&process.argv[1]&&import.meta.url===new URL('file://'+process.argv[1]).href){tests();console.log('15 checks passed');console.log(render(sample))}
+if(typeof process!=='undefined'&&process.argv[1]&&import.meta.url===new URL('file://'+process.argv[1].split('/').map(encodeURIComponent).join('/')).href){tests();console.log('15 checks passed');console.log(render(sample))}

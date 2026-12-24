@@ -5,14 +5,23 @@
   "sources": [
     {
       "id": "proposal",
-      "label": "Sample proposal"
+      "label": "Sample signed proposal"
+    },
+    {
+      "id": "discussion",
+      "label": "Sample team discussion"
     }
   ],
   "evidence": [
     {
       "sourceId": "proposal",
       "location": "page 2",
-      "excerpt": "June 12 is confirmed. June 19 is pending."
+      "excerpt": "Delivery on June 12 is confirmed."
+    },
+    {
+      "sourceId": "discussion",
+      "location": "message 4",
+      "excerpt": "June 19 is proposed; no approval yet."
     }
   ]
 }

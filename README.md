@@ -66,6 +66,10 @@ Discovery has been tested against the signed 0.2.1 release binary on macOS; live
 
 [Read the eight included Skill instructions](skills/README.md). Skills describe workflows and source verification. They are not executable plugins, credentials or access grants. Installing third-party instructions into Anchoris requires the application's supported, signed distribution and review process. No public marketplace upload is enabled by this kit.
 
+## Verify, contribute and maintain
+
+Run `node anchoris.mjs`, `node --test tests/*.test.mjs` and `python3 mcp.py --dry-run`. The two-source fixture preserves the confirmed June 12 date and the distinct proposed June 19 date. See [changelog](CHANGELOG.md), [security reporting](SECURITY.md), [contribution guide](CONTRIBUTING.md), and [trademark guidance](TRADEMARKS.md). [Developer Preview](https://anchoris.app/developers) explains supported and planned features.
+
 ## License and contributions
 
 This kit, draft schema, sample files and bundled Skill instructions in this repository are available under [Apache License 2.0](LICENSE). Anchoris trademarks and the desktop application are outside that grant. Other Anchoris repositories have their own terms; check their licenses separately.
