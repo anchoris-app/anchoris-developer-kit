@@ -1,0 +1,18 @@
+{
+  "schemaVersion": "0.1",
+  "title": "Atlas handoff",
+  "maxBytes": 128,
+  "sources": [
+    {
+      "id": "proposal",
+      "label": "Sample proposal"
+    }
+  ],
+  "evidence": [
+    {
+      "sourceId": "proposal",
+      "location": "page 2",
+      "excerpt": "June 12 is confirmed. June 19 is pending."
+    }
+  ]
+}

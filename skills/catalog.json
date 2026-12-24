@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 2,
+  "skills": [
+    {
+      "id": "anchoris-find",
+      "version": "1.0.0",
+      "title": "Find",
+      "description": "Find files and relevant source passages, even without remembering the filename.",
+      "prompt": "Find my earlier notes and documents about this topic in Anchoris, with file paths and relevant evidence.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "find",
+      "capabilities": [
+        "search",
+        "read",
+        "metadata"
+      ]
+    },
+    {
+      "id": "anchoris-context",
+      "version": "1.2.0",
+      "title": "Context",
+      "description": "Build compact, source-grounded context for a question or analysis.",
+      "prompt": "Build a compact, source-grounded context brief from my selected Anchoris files before answering.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "context",
+      "capabilities": [
+        "context",
+        "read",
+        "context_packs_list",
+        "context_pack_get",
+        "context_map",
+        "context_digest"
+      ]
+    },
+    {
+      "id": "anchoris-project",
+      "version": "1.2.0",
+      "title": "Project",
+      "description": "Understand a project's materials, decisions, progress and next steps.",
+      "prompt": "Review the named project in Anchoris and summarize its current status, decisions, risks and next steps, with sources.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "project",
+      "capabilities": [
+        "project_materials",
+        "context",
+        "read",
+        "context_map",
+        "context_digest"
+      ]
+    },
+    {
+      "id": "anchoris-tasks",
+      "version": "1.0.0",
+      "title": "Tasks",
+      "description": "Extract source-grounded action items, owners and deadlines from local work materials.",
+      "prompt": "Find unresolved action items in my selected project, with owners, due dates and source locations.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "tasks",
+      "capabilities": [
+        "context",
+        "read",
+        "project_materials"
+      ]
+    },
+    {
+      "id": "anchoris-research",
+      "version": "1.0.0",
+      "title": "Research",
+      "description": "Compare evidence across local documents and captured sources, preserving citations and disagreements.",
+      "prompt": "Prepare a research brief comparing the evidence in my selected local sources, showing disagreements and gaps.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "research",
+      "capabilities": [
+        "search",
+        "context",
+        "read",
+        "metadata"
+      ]
+    },
+    {
+      "id": "anchoris-recall",
+      "version": "1.1.0",
+      "title": "Recall",
+      "description": "Find past decisions, work and earlier versions, with source references.",
+      "prompt": "Find earlier decisions about my topic, with dated evidence and original sources.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "recall",
+      "capabilities": [
+        "search_history",
+        "history",
+        "search",
+        "read",
+        "temporal_context"
+      ]
+    },
+    {
+      "id": "anchoris-data-tables",
+      "version": "1.2.0",
+      "title": "Data & Tables",
+      "description": "Calculate and compare authorized local CSV, TSV and Excel tables with source references.",
+      "prompt": "Find relevant rows and values in my local tables; cite sheet, row and column and report gaps.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "data",
+      "capabilities": [
+        "search",
+        "context",
+        "metadata",
+        "read",
+        "table_query",
+        "history"
+      ]
+    },
+    {
+      "id": "anchoris-document",
+      "version": "1.2.0",
+      "title": "Document",
+      "description": "Extract document structure, key passages and source-grounded summaries.",
+      "prompt": "Summarize my selected documents with their structure, key passages and source locations.",
+      "access": "free",
+      "distribution": "bundled",
+      "publisherId": "anchoris",
+      "publisherName": "Anchoris",
+      "runtime": "instructions",
+      "apiVersion": 1,
+      "minAppVersion": "0.2.1",
+      "stage": "released",
+      "icon": "templates",
+      "capabilities": [
+        "metadata",
+        "context",
+        "read",
+        "summaries",
+        "context_map",
+        "context_digest"
+      ]
+    }
+  ]
+}
